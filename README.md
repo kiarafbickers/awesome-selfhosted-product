@@ -138,6 +138,7 @@ The Awesome Self-hosted Product is a toolkit for makers to ship better products 
 - [HertzBeat](https://hertzbeat.dromara.org/) - A real-time monitoring system with custom-monitoring, high performance cluster and agentless. Support monitoring web, database, os, middleware, cloudnative, network and more. [Source Code](https://github.com/dromara/hertzbeat)) `Apache-2.0` `Java`
 - [Uptime Kuma](https://uptime.kuma.pet/) - A fancy self-hosted monitoring tool. ([Demo](https://demo.uptime.kuma.pet:27000/) [Source Code](https://github.com/louislam/uptime-kuma)) `MIT` `Nodejs/Docker`
 - [Upptime](https://66uptime.com/) - A fancy self-hosted monitoring tool. [Source Code](https://github.com/upptime/upptime)) `MIT`
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Website uptime and response-time history, TLS certificate and domain expiry checks, and public status pages. ([Demo](https://monitoring.kurkov.dev/demo)) `MIT` `Python/Docker`
 
 ## Idea Management Software
 
