@@ -278,6 +278,7 @@ The Awesome Self-hosted Product is a toolkit for makers to ship better products 
 
 - [Bagisto](https://bagisto.com/en/) - Leading Laravel e-commerce framework with multi-inventory sources, taxation, localization, dropshipping and more exciting features. ([Demo](https://demo.bagisto.com/), [Source Code](https://github.com/bagisto/bagisto)) `MIT` `PHP`
 - [Evershop](https://evershop.io/) - NodeJS E-commerce Platform.
+- [Shopevy](https://www.shopevy.com) - Open-source store builder with an AI store designer, built-in payments and shipping, on Cloudflare Workers. ([Source Code](https://github.com/shopevy/platform)) `MIT` `TypeScript`
 
 ### Image Optimization
 
