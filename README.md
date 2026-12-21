@@ -124,6 +124,7 @@ The Awesome Self-hosted Product is a toolkit for makers to ship better products 
 
 ### Billing
 
+- [AI Panel](https://ai.dtok.io) - MIT-licensed self-hosted AI API gateway with prepaid usage billing, multi-upstream key pools, rate limits, and OpenAI and Anthropic compatibility. ([Source Code](https://github.com/ai-dashboad/ai-panel)) `MIT` `Go`
 - [lago](https://www.getlago.com/) - Scalable and modular architecture for metering and usage-based billing, at every stage of your company. [Source Code](https://github.com/getlago/lago)) `AGPL-3.0` `Shell`
 
 
